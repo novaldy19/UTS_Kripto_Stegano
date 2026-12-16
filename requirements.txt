@@ -1,0 +1,6 @@
+cryptography>=44
+numpy
+scipy
+pillow
+scikit-image
+matplotlib

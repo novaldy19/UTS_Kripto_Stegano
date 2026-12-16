@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "kid": "k1",
+  "kdf": "pbkdf2-sha256",
+  "iter": 600000,
+  "salt": "Nwiyy7zR6HaWd4sql9S25Q==",
+  "nonce": "nVnpJSa5qNQjHZx6Ju8zRg==",
+  "ct": "k4VOFAJKdroR7DiUzgLUR4LwFh/AcGxSCvDRaEobXCQZlZ6G8a9ZDvQAAS+JsP0qkQbHq99oGZWkIjfalpiawhlfBwMk0+Zc48VSC+4n20i+xVqz8tpyDuOWHA+nMJK7Lh6kRZqlTjib6h0e7wqvTisFjTrdpaCjzJ/lkH9ds1MK7JItfJ6oJ7mooIi6+pXFGOc4eexCddTZEZuWyqrDfIFZCyU8SZdnWQ==",
+  "mac": "qAdeHs3bNHg4jgDHehhHproz2HR4c8wkWqAe7NppgRE="
+}
